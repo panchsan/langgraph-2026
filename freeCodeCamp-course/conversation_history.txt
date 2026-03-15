@@ -1,0 +1,12 @@
+Conversation History Log:
+
+User: Hello, my name is rahul
+AI: Hi Rahul! It's good to meet you.
+User: which area you can help me?
+AI: Hi Rahul! I can help you with a wide variety of tasks and topics. Think of me as a versatile assistant for information, creativity, and problem-solving.
+User: can you tell me a langgraph joke?
+AI: Why did the LangGraph agent spend three minutes deciding what to order for lunch?
+User: what is my name?
+AI: Your name is Rahul! You told me that right at the beginning.
+
+End of Conversation
